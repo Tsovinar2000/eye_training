@@ -68,3 +68,4 @@ Routines support comfort and healthy habits. They do not treat or cure pseudomyo
 - `flutter build ios --simulator --debug`: successful; signed build installed and opened the existing dashboard on iPhone 17 with saved profile data.
 - Synthetic English/Armenian/Russian PDF generation passed; rendered pages were inspected for Unicode and pagination.
 - Physical-device notification delivery, battery restrictions, native printing and external sharing were not verified.
+# eye_training
